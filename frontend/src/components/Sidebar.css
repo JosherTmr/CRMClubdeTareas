@@ -1,0 +1,42 @@
+@import '../styles/theme.css';
+
+.sidebar {
+  background-color: var(--rebecca-purple);
+  color: white;
+  width: 250px;
+  height: 100vh;
+  padding: 20px;
+  display: flex;
+  flex-direction: column;
+}
+
+.sidebar-title {
+  text-align: center;
+  margin-bottom: 30px;
+  font-size: 2rem;
+}
+
+.sidebar-menu {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.sidebar-menu li a {
+  color: white;
+  text-decoration: none;
+  display: block;
+  padding: 15px;
+  border-radius: 5px;
+  margin-bottom: 10px;
+}
+
+.sidebar-menu li a:hover {
+  background-color: var(--picton-blue);
+}
+
+.sidebar-menu li a.active {
+  background-color: var(--pear);
+  color: black;
+  font-weight: bold;
+}

@@ -1,0 +1,13 @@
+:root {
+  --pear: #d3d92b;
+  --magenta: #e73c88;
+  --rebecca-purple: #613789;
+  --baby-powder: #fbfdfb;
+  --picton-blue: #1fabe2;
+}
+
+body {
+  background-color: var(--baby-powder);
+  font-family: sans-serif;
+  margin: 0;
+}

@@ -1,0 +1,18 @@
+@import '../styles/theme.css';
+
+.card {
+  background-color: var(--baby-powder);
+  border: 1px solid #eee;
+  border-radius: 8px;
+  box-shadow: 0 4px 6px rgba(0, 0, 0, 0.1);
+  padding: 20px;
+  margin: 10px;
+}
+
+.card-title {
+  margin-top: 0;
+}
+
+.card-content {
+  color: #333;
+}

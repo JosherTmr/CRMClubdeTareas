@@ -1,0 +1,23 @@
+@import '../styles/theme.css';
+
+.button {
+  border: none;
+  padding: 10px 20px;
+  cursor: pointer;
+  border-radius: 5px;
+  font-weight: bold;
+}
+
+.button-primary {
+  background-color: var(--magenta);
+  color: white;
+}
+
+.button-primary:hover {
+  background-color: var(--picton-blue);
+}
+
+.button-secondary {
+  background-color: var(--pear);
+  color: black;
+}
