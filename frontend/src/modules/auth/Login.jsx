@@ -1,4 +1,4 @@
-import React, 'react';
+import React from 'react';
 import useAuthStore from '../../store/authStore';
 import Button from '../../components/Button';
 import './Login.css';
